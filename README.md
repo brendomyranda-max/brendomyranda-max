@@ -50,6 +50,10 @@ Sistema que reúne a operação de um restaurante ou mercado em uma só platafor
 
 ## 🛠️ Tecnologias
 
+**Foco atual**
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+
 **Frontend**
 
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
@@ -71,6 +75,12 @@ Sistema que reúne a operação de um restaurante ou mercado em uma só platafor
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
+**Noções básicas (estudos desde set/2023)**
+
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![Assembly](https://img.shields.io/badge/Assembly-525252?style=flat-square)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+
 ## 💻 Sistemas e redes
 
 ![Linux](https://img.shields.io/badge/Arch_Linux-1793D1?style=flat-square&logo=archlinux&logoColor=white)
@@ -79,9 +89,11 @@ Sistema que reúne a operação de um restaurante ou mercado em uma só platafor
 - Conhecimentos básicos de **redes de computadores**.
 - Configuração de **switch gerenciável**.
 
-## 📚 O que estou estudando
+## 📚 Minha trajetória
 
-- Fundamentos de desenvolvimento enquanto evoluo o DoixP, para entender e explicar o código sem depender só das ferramentas de IA.
+Desde **setembro de 2023** estudo programação por conta própria, de forma autodidata. Comecei pelo básico de **C** e **Assembly**, passei por **Python**, **JavaScript** e **React**, e acabei preferindo **Java**, que hoje é o meu foco.
+
+Continuo estudando os fundamentos enquanto evoluo o DoixP, para entender e explicar o código sem depender só das ferramentas de IA.
 
 ## 📫 Contato
 
