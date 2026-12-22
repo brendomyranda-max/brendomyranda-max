@@ -2,7 +2,7 @@
 
 # Olá, eu sou o Brendo Myranda 👋
 
-**Buscando minha primeira oportunidade em TI:** estágio, desenvolvimento júnior ou suporte técnico.
+**Profissional de TI em transição para desenvolvimento** · foco em Java · criador do DoixP
 
 [![DoixP](https://img.shields.io/badge/Projeto-DoixP-1f6feb?style=flat-square)](https://doixp.com)
 [![Perfil](https://img.shields.io/badge/GitHub-brendomyranda--max-181717?style=flat-square&logo=github)](https://github.com/brendomyranda-max)
